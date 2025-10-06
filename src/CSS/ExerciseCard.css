@@ -1,0 +1,29 @@
+/* ExerciseCard.css */
+.exercise-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,212,255,0.12);
+  text-align: left;
+  color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.exercise-card:hover {
+  transform: translateY(-5px);
+}
+
+.exercise-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.exercise-card p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+.exercise-card strong {
+  color: #00d4ff;
+}

@@ -1,0 +1,35 @@
+/* Body Part Buttons Container */
+.bodypart-selector {
+  display: flex;
+  flex-wrap: wrap;       /* Allows multiple rows if needed */
+  justify-content: center;
+  gap: 15px;             /* Space between buttons */
+  margin: 25px 0;        /* Space above and below the buttons */
+}
+
+/* Individual Body Part Button */
+.bodypart-btn {
+  padding: 12px 24px;                 /* Bigger and comfortable */
+  border-radius: 12px;                /* Rounded corners */
+  border: 2px solid #00d4ff;         /* Blue border */
+  background: rgba(0, 212, 255, 0.1); /* Light transparent background */
+  color: #fff;                        /* White text */
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.bodypart-btn:hover {
+  background: #00d4ff;  /* Blue background on hover */
+  color: #001C40;       /* Dark text on hover */
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* Active / Selected Button (Optional) */
+.bodypart-btn.active {
+  background: #001C40;  /* Dark background */
+  color: #00d4ff;       /* Highlight text */
+  border-color: #00d4ff;
+}

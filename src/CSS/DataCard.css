@@ -1,0 +1,62 @@
+
+
+.data-section {
+  width: 100%;
+  background: #000d1f;  
+  padding: 60px 0; /* spacing around the cards */
+}
+
+/* Container for all cards */
+.data-container {
+  display: flex;
+  flex-wrap: wrap;           /* wrap cards on smaller screens */
+  justify-content: space-between;
+  gap: 20px;                 /* spacing between cards */
+  max-width: 1200px;         /* optional max width */
+  margin: 0 auto;            /* center horizontally */
+  padding: 0 20px;
+}
+
+/* Individual card */
+.data-container-card {
+  flex: 1 1 220px;           /* grow, shrink, min-width */
+  padding: 30px 20px;
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.1); /* subtle translucent effect */
+  backdrop-filter: blur(10px);                /* frosted glass effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.data-container-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Card title */
+.data-card-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;              /* white text for readability */
+  margin-bottom: 12px;
+}
+
+/* Card description */
+.data-card-description {
+  font-size: 14px;
+  color: #e0e0e0;           /* lighter text for contrast */
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .data-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .data-container-card {
+    width: 100%;
+    max-width: 400px;
+  }
+}

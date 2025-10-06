@@ -1,0 +1,86 @@
+.diet-page-container {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #001C40;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.diet-page-container h1 {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.diet-intro {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.day-plan {
+  margin-bottom: 40px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.day-plan h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+  padding-bottom: 6px;
+}
+
+.meal-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.meal-table th,
+.meal-table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.meal-table th {
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+}
+
+.meal-table td {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.diet-tips {
+  margin-top: 50px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.diet-tips ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.download-btn {
+  margin-top: 30px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #001C40;
+  background-color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.download-btn:hover {
+  background-color: #001C40;
+  color: #fff;
+}
